@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Outlet Oficial – Marketplace para Marcas</title>
+  <meta name="description" content="El primer marketplace outlet 100% con marcas oficiales. Vende tu stock excedente directamente a compradores que buscan autenticidad y descuentos reales.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    body { background-image: url('/fondo1.png'); color: #111; line-height: 1.6; }
+    .container { width: 90%; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    header { text-align: center; margin-bottom: 50px; }
+    h1 { font-size: 2.2rem; margin-bottom: 16px; color: #cfee5e; }
+    h2 { font-size: 1.6rem; margin: 32px 0 16px; color: #cfee5e; }
+    p { margin-bottom: 16px; font-size: 1.05rem; }
+    .btn {
+      display: inline-block;
+      background: #444444;
+      color: #cfee5e;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin: 20px 0;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #f7fa4d; color:black; }
+    form { background: #444444; padding: 28px; border-left: 4px solid #e3f72e; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-radius: 0 8px 8px 0; color:rgb(216, 214, 214); }
+    label { display: block; margin: 16px 0 6px; font-weight: 600; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    .checkbox-group { margin: 12px 0; }
+    .footer { text-align: center; margin-top: 60px; font-size: 0.9rem; color: #1b1b1b; }
+    ul { padding-left: 20px; margin: 12px 0; }
+    li { margin-bottom: 8px; }
+    .highlight { background: #444444; padding: 24px; border-left: 4px solid #e3f72e; margin: 24px 0; border-radius: 0 8px 8px 0; color:rgb(202, 200, 200);}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>El primer marketplace outlet 100% con marcas oficiales</h1>
+      <p>Vende tu stock excedente, colecciones pasadas o muestras directamente a miles de compradores que buscan autenticidad y descuentos reales.</p>
+      <a href="#form" class="btn">→ Sí, quiero unirme como marca fundadora</a>
+    </header>
+
+    <section>
+      <h2>¿Qué es I-Outlets?</h2>
+      <p>Somos una plataforma exclusiva donde <strong>solo marcas verificadas</strong> pueden vender sus productos outlet <strong>bajo su propio nombre</strong> —sin intermediarios, sin falsificaciones y sin dañar su imagen premium.</p>
+      <p>Imagina el outlet físico perfecto… pero online, unificado y accesible desde cualquier lugar.</p>
+    </section>
+
+    <section>
+      <h2>Beneficios para tu marca</h2>
+      <ul>
+        <li><strong>Liquida rápido</strong> tu stock estacional, excedente o muestras</li>
+        <li><strong>Control total</strong>: tú defines precios, fotos, políticas y envíos</li>
+        <li><strong>Cero costos fijos</strong>: solo pagas una comisión por venta (condiciones fundadoras sin comisión inicial)</li>
+        <li><strong>Visibilidad garantizada</strong>: apareces ante usuarios que ya buscan ofertas auténticas</li>
+        <li><strong>Confianza certificada</strong>: todos los productos muestran “Vendido por [Tu Marca]”, como en Amazon</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>¿Para quién es?</h2>
+      <p>Marcas de <strong>ropa, calzado, accesorios, electrónica, hogar, belleza</strong> o lifestyle que tengan stock no vendido, colecciones pasadas o productos de muestra.</p>
+      <p><em>No aceptamos vendedores individuales, dropshippers ni reventas.</em></p>
+    </section>
+
+    <div class="highlight">
+      <h2>Sé una marca fundadora</h2>
+      <p>Estamos invitando a un grupo selecto de marcas a formar parte de nuestro lanzamiento. Como marca fundadora, obtendrás:</p>
+      <ul>
+        <li>0% de comisión en tus primeras ventas</li>
+        <li>Soporte prioritario y onboarding personalizado</li>
+        <li>Participación en la definición de la plataforma</li>
+      </ul>
+    </div>
+
+    <section id="form">
+      <h2>¿Te interesa probarlo?</h2>
+      <p>Reserva tu espacio en menos de 2 minutos. Solo marcas verificadas serán aceptadas.</p>
+      <form action="https://formsubmit.co/chacodevinnovation@gmail.com" method="POST">
+        <input type="hidden" name="_webhook" value="https://script.google.com/macros/s/AKfycbwXVliK71Nk60fd5OYzWH_9S40eSQJdB6vGUMQQ8j3vFvFNjJLznwxBxGOBwEQGQ57JPQ/exec">
+        <!-- 🔑 Token secreto -->
+        <input type="hidden" name="token" value="cd8f3kL9mNpQ">
+       
+        <input type="hidden" name="_subject" value="Solicitud de marca - I-Outlets">
+        <input type="hidden" name="_next" value="https://tudominio.com/gracias.html">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label for="marca">Nombre de la marca *</label>
+        <input type="text" id="marca" name="Nombre de la marca" required>
+
+        <label for="rubro">Rubro principal *</label>
+        <select id="rubro" name="Rubro" required>
+          <option value="">Selecciona</option>
+          <option value="Ropa">Ropa</option>
+          <option value="Calzado">Calzado</option>
+          <option value="Accesorios">Accesorios</option>
+          <option value="Electrónica">Electrónica</option>
+          <option value="Hogar">Hogar</option>
+          <option value="Belleza">Belleza</option>
+          <option value="Otro">Otro</option>
+        </select>
+
+        <label for="web">Sitio web oficial *</label>
+        <input type="url" id="web" name="Sitio web" required>
+
+        <label for="email">Correo corporativo (ej: ventas@tummarca.com) *</label>
+        <input type="email" id="email" name="Correo corporativo" required>
+
+        <label>¿Tienes stock outlet o excedente para vender en los próximos 60 días?</label>
+        <div class="checkbox-group">
+          <label><input type="radio" name="Stock" value="Sí, ya tenemos productos listos" required> Sí, ya tenemos productos listos</label><br>
+          <label><input type="radio" name="Stock" value="Estamos evaluando opciones"> Estamos evaluando opciones</label><br>
+          <label><input type="radio" name="Stock" value="No en este momento"> No en este momento</label>
+        </div>
+
+        <label for="whatsapp">WhatsApp de contacto (opcional)</label>
+        <input type="tel" id="whatsapp" name="WhatsApp">
+
+        <button type="submit" class="btn" style="width:100%; margin-top:20px;">Enviar solicitud</button>
+      </form>
+    </section>
+
+    <div class="footer">
+      <p>¿Eres comprador? Próximamente podrás acceder a miles de productos outlet de marcas reales, todo en un solo lugar.</p>
+      <p>&copy; 2025 I-Outlets. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</body>
+</html>
